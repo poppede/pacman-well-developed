@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pac-Man Retro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">PAC‑MAN RETRO</div>
+      <div class="hud">
+        <div><span class="label">Puntos</span> <span id="score">0</span></div>
+        <div><span class="label">Vidas</span> <span id="lives">3</span></div>
+        <div><span class="label">Nivel</span> <span id="level">1</span></div>
+      </div>
+    </header>
+
+    <main class="stage">
+      <div class="canvas-wrap">
+        <canvas id="game" width="672" height="744"></canvas>
+        <div id="overlay" class="overlay hidden"></div>
+      </div>
+
+      <aside class="panel">
+        <h2>Controles</h2>
+        <ul class="controls">
+          <li><span class="key">⬅️ ⬆️ ➡️ ⬇️</span> Mover</li>
+          <li><span class="key">WASD</span> Mover</li>
+          <li><span class="key">P / ESC</span> Pausar</li>
+          <li><span class="key">M</span> Cambiar música</li>
+          <li><span class="key">R</span> Reiniciar</li>
+        </ul>
+        <p class="note">Come todas las pildoras para ganar una vida extra.</p>
+      </aside>
+    </main>
+
+    <section class="mobile-controls">
+      <div class="pad">
+        <button class="btn dir" data-dir="up">▲</button>
+        <div class="row">
+          <button class="btn dir" data-dir="left">◀</button>
+          <button class="btn dir" data-dir="down">▼</button>
+          <button class="btn dir" data-dir="right">▶</button>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn action" id="btnPause">Pausar</button>
+        <button class="btn action" id="btnMusic">Música</button>
+        <button class="btn action" id="btnRestart">Reiniciar</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
